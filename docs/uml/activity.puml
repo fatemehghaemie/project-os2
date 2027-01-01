@@ -1,0 +1,39 @@
+@startuml
+!theme plain
+skinparam dpi 130
+title Activity Diagram: Edit Task (story 9)
+<style>
+activityDiagram {
+  start {
+    BackgroundColor black
+  }
+}
+</style>
+start
+if (user logged in?) then (no)
+  :Show "Please log in first.";
+  stop
+else (yes)
+endif
+:Read task ID;
+if (task exists and belongs to user?) then (no)
+  :Show "Item not found";
+  stop
+else (yes)
+endif
+if (task not done?) then (no)
+  :Show "Only a task that is not done can be edited.";
+  stop
+else (yes)
+endif
+:Read new title, priority and deadline;
+if (all new values valid?) then (no)
+  :Show error reason;
+  :Keep task unchanged;
+  stop
+else (yes)
+endif
+:Save all changes together;
+:Show "Task updated.";
+stop
+@enduml

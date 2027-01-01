@@ -1,0 +1,44 @@
+@startuml
+!theme plain
+skinparam dpi 130
+title Object Diagram: a user with two lists and two tasks
+object "user1 : User" as u {
+  id = 1
+  username = "sara"
+  passwordHash = "salt:hash"
+}
+object "list1 : TaskList" as l1 {
+  id = 1
+  ownerId = 1
+  name = "Home"
+}
+object "list2 : TaskList" as l2 {
+  id = 2
+  ownerId = 1
+  name = "University"
+}
+object "task1 : Task" as t1 {
+  id = 1
+  listId = 1
+  title = "Buy bread"
+  priority = LOW
+  deadline = deadline1
+  status = NOT_DONE
+}
+object "task2 : Task" as t2 {
+  id = 2
+  listId = 1
+  title = "Wash dishes"
+  priority = HIGH
+  deadline = empty
+  status = DONE
+}
+object "deadline1 : Deadline" as d {
+  date = 2027-01-20
+}
+u -- l1
+u -- l2
+l1 -- t1
+l1 -- t2
+t1 *-- d
+@enduml
