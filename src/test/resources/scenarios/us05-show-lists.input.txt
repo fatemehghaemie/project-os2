@@ -1,0 +1,26 @@
+1
+sara
+password1
+2
+sara
+password1
+5
+4
+Home
+4
+University
+7
+1
+Buy bread
+2
+
+7
+1
+Wash dishes
+2
+
+10
+1
+1
+5
+0

@@ -1,0 +1,253 @@
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 1
+Username: sara
+Password: password1
+Account created. Please log in.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: sara
+Password: password1
+Logged in.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name:    
+Error: List name must be 1 to 40 characters.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+List created with ID 1.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Error: List name must be 1 to 40 characters.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name:   Home  
+List created with ID 2.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name: Home
+Error: You already have a list with this name.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+ID: 1 | Name: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa | Remaining tasks: 0
+ID: 2 | Name: Home | Remaining tasks: 0
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 3
+Logged out.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 1
+Username: reza
+Password: password1
+Account created. Please log in.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: reza
+Password: password1
+Logged in.
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name: Home
+List created with ID 3.
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+ID: 3 | Name: Home | Remaining tasks: 0
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 0
+Goodbye
