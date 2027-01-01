@@ -1,0 +1,174 @@
+@startuml
+!theme plain
+skinparam dpi 130
+hide empty members
+skinparam nodesep 30
+title Class Diagram
+left to right direction
+
+class Main {
+  +{static} main(args: String[]): void
+  ~{static} run(in: BufferedReader, out: PrintStream, clock: Clock): void
+}
+
+package todo.cli {
+  class Menu {
+    -items: List<MenuItem>
+    +run(): void
+    -show(): void
+    -execute(choice: String): void
+  }
+  class MenuItem <<record>> {
+    -number: int
+    -label: String
+    -action: Runnable
+  }
+  class AuthCommands {
+    +menuItems(): List<MenuItem>
+    -register(): void
+    -login(): void
+    -logout(): void
+  }
+  class TaskListCommands {
+    +menuItems(): List<MenuItem>
+    -createList(): void
+    -showLists(): void
+    -deleteList(): void
+  }
+  class TaskCommands {
+    +menuItems(): List<MenuItem>
+    -addTask(): void
+    -showTasks(): void
+    -editTask(): void
+    -changeTaskStatus(): void
+    -deleteTask(): void
+    -showOverdueTasks(): void
+  }
+  class Console {
+    -in: BufferedReader
+    -out: PrintStream
+    +print(line: String): void
+    +ask(prompt: String): String
+    +askId(prompt: String): long
+    +{static} parsePriority(text: String): Priority
+    +{static} parseStatus(text: String): TaskStatus
+    +{static} parseDate(text: String): LocalDate
+  }
+}
+
+package todo.service {
+  interface CurrentUser {
+    +requireUser(): User
+  }
+  interface PasswordHasher {
+    +hash(password: String): PasswordHash
+    +matches(password: String, hash: PasswordHash): boolean
+  }
+  class Pbkdf2PasswordHasher
+  class AuthService {
+    -loggedInUser: User
+    +requireGuest(): void
+    +requireUser(): User
+    +loggedInUser(): Optional<User>
+    +register(rawUsername: String, password: String): User
+    +login(rawUsername: String, password: String): User
+    +logout(): void
+  }
+  class TaskListService {
+    +createList(rawName: String): TaskList
+    +showLists(): List<ListSummary>
+    +getList(listId: long): TaskList
+    +deleteList(listId: long): void
+  }
+  class TaskService {
+    -clock: Clock
+    +addTask(listId: long, rawTitle: String, priority: Priority, deadlineDate: Optional<LocalDate>): Task
+    +showTasks(listId: long): List<Task>
+    +getTask(taskId: long): Task
+    +editTask(taskId: long, rawTitle: String, priority: Priority, deadlineDate: Optional<LocalDate>): Task
+    +changeTaskStatus(taskId: long, status: TaskStatus): Task
+    +deleteTask(taskId: long): void
+    +showOverdueTasks(): List<OverdueTask>
+  }
+  class ListSummary <<record>> {
+    -list: TaskList
+    -remainingTasks: long
+  }
+  class OverdueTask <<record>> {
+    -task: Task
+    -listName: ListName
+  }
+}
+
+package todo.repository {
+  interface UserRepository {
+    +nextId(): long
+    +save(user: User): void
+    +findByUsername(username: Username): Optional<User>
+  }
+  interface TaskListRepository {
+    +nextId(): long
+    +save(list: TaskList): void
+    +findById(listId: long): Optional<TaskList>
+    +findByOwnerId(ownerId: long): List<TaskList>
+    +deleteById(listId: long): void
+  }
+  interface TaskRepository {
+    +nextId(): long
+    +save(task: Task): void
+    +findById(taskId: long): Optional<Task>
+    +findByListId(listId: long): List<Task>
+    +deleteById(taskId: long): void
+  }
+  class DataAccessException
+}
+
+package todo.repository.memory {
+  class InMemoryUserRepository {
+    -users: Map<Long, User>
+    -lastId: long
+  }
+  class InMemoryTaskListRepository {
+    -lists: Map<Long, TaskList>
+    -lastId: long
+  }
+  class InMemoryTaskRepository {
+    -tasks: Map<Long, Task>
+    -lastId: long
+  }
+}
+
+Main ..> Menu : creates
+Menu o-- "1..*" MenuItem
+Menu --> AuthService
+Menu --> Console
+AuthCommands --> Console
+TaskListCommands --> Console
+TaskCommands --> Console
+AuthCommands --> AuthService
+TaskListCommands --> TaskListService
+TaskListCommands --> CurrentUser
+TaskCommands --> TaskService
+TaskCommands --> TaskListService
+TaskCommands --> CurrentUser
+
+AuthService ..|> CurrentUser
+Pbkdf2PasswordHasher ..|> PasswordHasher
+AuthService --> PasswordHasher
+AuthService --> UserRepository
+TaskListService --> CurrentUser
+TaskListService --> TaskListRepository
+TaskListService --> TaskRepository
+TaskListService ..> ListSummary
+TaskService --> CurrentUser
+TaskService --> TaskListRepository
+TaskService --> TaskRepository
+TaskService ..> OverdueTask
+
+InMemoryUserRepository ..|> UserRepository
+InMemoryTaskListRepository ..|> TaskListRepository
+InMemoryTaskRepository ..|> TaskRepository
+UserRepository ..> DataAccessException : throws
+TaskListRepository ..> DataAccessException : throws
+TaskRepository ..> DataAccessException : throws
+@enduml
