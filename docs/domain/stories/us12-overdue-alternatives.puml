@@ -1,0 +1,19 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 12: Show Overdue Tasks (alternative paths)
+rectangle "Alternative path 1: no overdue tasks" as f1 {
+  actor "User" as f1a0
+  rectangle "<&monitor> Application" as f1a1 #E3F2FD
+  file "overdue tasks" as f1w1 #FFF8E1
+  f1a0 --> f1w1 : "1. requests"
+  f1w1 --> f1a1 : "from"
+  file ""no overdue tasks"\nmessage" as f1w2 #FFF8E1
+  f1a1 --> f1w2 : "2. shows"
+  f1w2 --> f1a0 : "to"
+}
+@enduml

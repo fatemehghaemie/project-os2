@@ -1,0 +1,25 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 11: Delete Task (alternative paths)
+rectangle "Alternative path 1: user cancels" as f1 {
+  actor "User" as f1a0
+  rectangle "<&monitor> Application" as f1a1 #E3F2FD
+  file "task" as f1w1 #FFF8E1
+  f1a0 --> f1w1 : "1. selects"
+  f1w1 --> f1a1 : "in"
+  file "delete confirmation" as f1w2 #FFF8E1
+  f1a1 --> f1w2 : "2. requests"
+  f1w2 --> f1a0 : "from"
+  file "cancellation" as f1w3 #FFF8E1
+  f1a0 --> f1w3 : "3. gives"
+  f1w3 --> f1a1 : "to"
+  file "task in list" as f1w4 #FFF8E1
+  f1a1 --> f1w4 : "4. keeps"
+  f1w4 --> f1a0 : "for"
+}
+@enduml
