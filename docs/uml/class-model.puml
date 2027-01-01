@@ -1,0 +1,77 @@
+@startuml
+!theme plain
+skinparam dpi 130
+hide empty members
+title Class Diagram: todo.model package
+
+class User <<record>> {
+  -id: long
+  -username: Username
+  -passwordHash: PasswordHash
+}
+class TaskList <<record>> {
+  -id: long
+  -ownerId: long
+  -name: ListName
+  +isOwnedBy(userId: long): boolean
+}
+class Task <<record>> {
+  -id: long
+  -listId: long
+  -title: TaskTitle
+  -priority: Priority
+  -deadline: Optional<Deadline>
+  -status: TaskStatus
+  +{static} create(id: long, listId: long, title: TaskTitle, priority: Priority, deadline: Optional<Deadline>): Task
+  +requireEditable(): void
+  +edit(newTitle: TaskTitle, newPriority: Priority, newDeadline: Optional<Deadline>): Task
+  +changeStatus(newStatus: TaskStatus): Task
+  +isDone(): boolean
+  +isOverdue(today: LocalDate): boolean
+}
+class Username <<record>> {
+  -value: String
+}
+class PasswordHash <<record>> {
+  -value: String
+}
+class ListName <<record>> {
+  +{static} MAX_LENGTH: int = 40
+  -value: String
+}
+class TaskTitle <<record>> {
+  +{static} MAX_LENGTH: int = 80
+  -value: String
+}
+class Deadline <<record>> {
+  -date: LocalDate
+  +{static} of(date: LocalDate, today: LocalDate): Deadline
+  +isBefore(day: LocalDate): boolean
+}
+enum Priority {
+  LOW
+  MEDIUM
+  HIGH
+  +label(): String
+}
+enum TaskStatus {
+  NOT_DONE
+  DONE
+  +label(): String
+}
+
+User "1" -- "0..*" TaskList : owns >
+TaskList "1" -- "0..*" Task : contains >
+User *-- "1" Username
+User *-- "1" PasswordHash
+TaskList *-- "1" ListName
+Task *-- "1" TaskTitle
+Task *-- "0..1" Deadline
+Task --> "1" Priority
+Task --> "1" TaskStatus
+class BusinessRuleException {
+  +BusinessRuleException(message: String)
+}
+BusinessRuleException --|> RuntimeException
+Task ..> BusinessRuleException : throws
+@enduml

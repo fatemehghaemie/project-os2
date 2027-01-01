@@ -1,0 +1,27 @@
+@startuml
+!theme plain
+skinparam dpi 130
+title Component Diagram
+component "todo.Main\n(startup)" as main
+component "todo.cli" as cli
+component "todo.service" as service
+component "todo.repository.memory" as memory
+component "todo.model" as model
+interface UserRepository as ur
+interface TaskListRepository as lr
+interface TaskRepository as tr
+
+main ..> cli
+main ..> service
+main ..> memory
+cli ..> service
+service ..( ur
+service ..( lr
+service ..( tr
+memory -up- ur
+memory -up- lr
+memory -up- tr
+cli ..> model
+service ..> model
+memory ..> model
+@enduml
