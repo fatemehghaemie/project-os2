@@ -1,0 +1,29 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 8: Show Tasks of a List (alternative paths)
+rectangle "Alternative path 2: list is empty" as f2 {
+  actor "User" as f2a0
+  rectangle "<&monitor> Application" as f2a1 #E3F2FD
+  file "empty list" as f2w1 #FFF8E1
+  f2a0 --> f2w1 : "1. selects"
+  f2w1 --> f2a1 : "in"
+  file ""no tasks" message" as f2w2 #FFF8E1
+  f2a1 --> f2w2 : "2. shows"
+  f2w2 --> f2a0 : "to"
+}
+rectangle "Alternative path 1: task has no deadline" as f1 {
+  actor "User" as f1a0
+  rectangle "<&monitor> Application" as f1a1 #E3F2FD
+  file "list" as f1w1 #FFF8E1
+  f1a0 --> f1w1 : "1. selects"
+  f1w1 --> f1a1 : "in"
+  file "task with\n"No deadline"" as f1w2 #FFF8E1
+  f1a1 --> f1w2 : "2. shows"
+  f1w2 --> f1a0 : "to"
+}
+@enduml

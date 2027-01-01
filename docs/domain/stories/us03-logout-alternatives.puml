@@ -1,0 +1,22 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 3: Log out (alternative paths)
+rectangle "Alternative path 1: operation after logout" as f1 {
+  actor "Guest" as f1a0
+  rectangle "<&monitor> Application" as f1a1 #E3F2FD
+  file "any operation of\nstories 4 to 12" as f1w1 #FFF8E1
+  f1a0 --> f1w1 : "1. requests"
+  f1w1 --> f1a1 : "from"
+  file ""please log in first"\nmessage" as f1w2 #FFF8E1
+  f1a1 --> f1w2 : "2. shows"
+  f1w2 --> f1a0 : "to"
+  file "login" as f1w3 #FFF8E1
+  f1a0 --> f1w3 : "3. repeats"
+  f1w3 --> f1a1 : "in"
+}
+@enduml

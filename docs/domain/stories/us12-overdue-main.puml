@@ -1,0 +1,21 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 12: Show Overdue Tasks (main path)
+actor "User" as a0
+rectangle "<&monitor> Application" as a1 #E3F2FD
+file "overdue tasks" as w1 #FFF8E1
+a0 --> w1 : "1. requests"
+w1 --> a1 : "from"
+file "tasks not done with\ndeadline before today" as w2 #FFF8E1
+a1 --> w2 : "2. collects"
+file "tasks by deadline\nand ID" as w3 #FFF8E1
+a1 --> w3 : "3. sorts"
+file "tasks with list name" as w4 #FFF8E1
+a1 --> w4 : "4. shows"
+w4 --> a0 : "to"
+@enduml
