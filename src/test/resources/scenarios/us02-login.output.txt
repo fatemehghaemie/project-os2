@@ -1,0 +1,144 @@
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 1
+Username: sara
+Password: password1
+Account created. Please log in.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: reza
+Password: password1
+Error: Incorrect username or password.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: sara
+Password: password2
+Error: Incorrect username or password.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+Error: Please log in first.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: sara
+Password: password1
+Logged in.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+You have no lists yet.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Error: Please log out first.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 0
+Goodbye
