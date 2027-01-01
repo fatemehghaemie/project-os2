@@ -10,3 +10,21 @@
 mvn package
 java -jar target/todo-app.jar
 ```
+
+
+## ساختار پروژه
+
+```
+src/main/java/todo/
+  Main.java             startup
+  cli/                  command-line interface
+  service/              use cases and rules
+  repository/           repository interfaces
+  repository/memory/    in-memory storage
+  model/                entities and value objects
+src/test/               behaviour scenarios
+docs/domain/            domain stories and domain model
+docs/uml/               UML diagrams
+docs/architecture.md    architecture notes
+docs/report.pdf         report
+```
