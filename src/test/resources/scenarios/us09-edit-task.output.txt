@@ -1,0 +1,393 @@
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 1
+Username: sara
+Password: password1
+Account created. Please log in.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: sara
+Password: password1
+Logged in.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name: Home
+List created with ID 1.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 7
+List ID: 1
+Title: Buy bread
+Priority (1: Low, 2: Medium, 3: High): 1
+Deadline as YYYY-MM-DD (empty: no deadline): 2027-01-12
+Task added with ID 1.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+ID: 1 | Title: Buy bread | Priority: Low | Deadline: 2027-01-12 | Status: Not done
+New title (empty: keep): Buy milk
+New priority (1: Low, 2: Medium, 3: High, empty: keep): 3
+New deadline as YYYY-MM-DD (empty: keep, -: remove): 2027-01-15
+Task updated.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 1
+ID: 1 | Title: Buy milk | Priority: High | Deadline: 2027-01-15 | Status: Not done
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+ID: 1 | Title: Buy milk | Priority: High | Deadline: 2027-01-15 | Status: Not done
+New title (empty: keep): Buy fruit
+New priority (1: Low, 2: Medium, 3: High, empty: keep): 
+New deadline as YYYY-MM-DD (empty: keep, -: remove): 
+Task updated.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 1
+ID: 1 | Title: Buy fruit | Priority: High | Deadline: 2027-01-15 | Status: Not done
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+ID: 1 | Title: Buy fruit | Priority: High | Deadline: 2027-01-15 | Status: Not done
+New title (empty: keep): New title
+New priority (1: Low, 2: Medium, 3: High, empty: keep): 1
+New deadline as YYYY-MM-DD (empty: keep, -: remove): 2027-01-01
+Error: Deadline must be today or later.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+ID: 1 | Title: Buy fruit | Priority: High | Deadline: 2027-01-15 | Status: Not done
+New title (empty: keep): New title
+New priority (1: Low, 2: Medium, 3: High, empty: keep): 9
+New deadline as YYYY-MM-DD (empty: keep, -: remove): 
+Error: Priority must be Low, Medium or High.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+ID: 1 | Title: Buy fruit | Priority: High | Deadline: 2027-01-15 | Status: Not done
+New title (empty: keep):    
+New priority (1: Low, 2: Medium, 3: High, empty: keep): 1
+New deadline as YYYY-MM-DD (empty: keep, -: remove): 
+Error: Task title must be 1 to 80 characters.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 1
+ID: 1 | Title: Buy fruit | Priority: High | Deadline: 2027-01-15 | Status: Not done
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+ID: 1 | Title: Buy fruit | Priority: High | Deadline: 2027-01-15 | Status: Not done
+New title (empty: keep): Buy water
+New priority (1: Low, 2: Medium, 3: High, empty: keep): 
+New deadline as YYYY-MM-DD (empty: keep, -: remove): 
+Task updated.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 1
+ID: 1 | Title: Buy water | Priority: High | Deadline: 2027-01-15 | Status: Not done
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+ID: 1 | Title: Buy water | Priority: High | Deadline: 2027-01-15 | Status: Not done
+New title (empty: keep): 
+New priority (1: Low, 2: Medium, 3: High, empty: keep): 
+New deadline as YYYY-MM-DD (empty: keep, -: remove): -
+Task updated.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 1
+ID: 1 | Title: Buy water | Priority: High | Deadline: No deadline | Status: Not done
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 10
+Task ID: 1
+New status (1: Done, 2: Not done): 1
+Task status changed to 'Done'.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+Error: Only a task that is not done can be edited.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 1
+ID: 1 | Title: Buy water | Priority: High | Deadline: No deadline | Status: Done
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 0
+Goodbye
