@@ -1,0 +1,19 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 6: Delete List (main path)
+actor "User" as a0
+rectangle "<&monitor> Application" as a1 #E3F2FD
+file "list" as w1 #FFF8E1
+a0 --> w1 : "1. selects"
+w1 --> a1 : "in"
+file "that list is empty" as w2 #FFF8E1
+a1 --> w2 : "2. checks"
+file "empty list" as w3 #FFF8E1
+a1 --> w3 : "3. deletes"
+w3 --> a0 : "for"
+@enduml

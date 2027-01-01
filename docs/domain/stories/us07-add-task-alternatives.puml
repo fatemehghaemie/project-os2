@@ -1,0 +1,39 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 7: Add Task (alternative paths)
+rectangle "Alternative path 3: invalid deadline" as f3 {
+  actor "User" as f3a0
+  rectangle "<&monitor> Application" as f3a1 #E3F2FD
+  file "invalid date or\ndate before today" as f3w1 #FFF8E1
+  f3a0 --> f3w1 : "1. enters"
+  f3w1 --> f3a1 : "into"
+  file "invalid deadline\nmessage" as f3w2 #FFF8E1
+  f3a1 --> f3w2 : "2. shows"
+  f3w2 --> f3a0 : "to"
+}
+rectangle "Alternative path 2: invalid priority" as f2 {
+  actor "User" as f2a0
+  rectangle "<&monitor> Application" as f2a1 #E3F2FD
+  file "priority other than\nLow, Medium or High" as f2w1 #FFF8E1
+  f2a0 --> f2w1 : "1. enters"
+  f2w1 --> f2a1 : "into"
+  file "invalid priority\nmessage" as f2w2 #FFF8E1
+  f2a1 --> f2w2 : "2. shows"
+  f2w2 --> f2a0 : "to"
+}
+rectangle "Alternative path 1: invalid title" as f1 {
+  actor "User" as f1a0
+  rectangle "<&monitor> Application" as f1a1 #E3F2FD
+  file "empty title or more\nthan 80 characters" as f1w1 #FFF8E1
+  f1a0 --> f1w1 : "1. enters"
+  f1w1 --> f1a1 : "into"
+  file ""1 to 80 characters"\nmessage" as f1w2 #FFF8E1
+  f1a1 --> f1w2 : "2. shows"
+  f1w2 --> f1a0 : "to"
+}
+@enduml

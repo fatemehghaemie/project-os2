@@ -1,0 +1,39 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 9: Edit Task (alternative paths)
+rectangle "Alternative path 3: deadline is removed" as f3 {
+  actor "User" as f3a0
+  rectangle "<&monitor> Application" as f3a1 #E3F2FD
+  file "deadline removal" as f3w1 #FFF8E1
+  f3a0 --> f3w1 : "1. requests"
+  f3w1 --> f3a1 : "from"
+  file "task without deadline" as f3w2 #FFF8E1
+  f3a1 --> f3w2 : "2. saves"
+  f3w2 --> f3a0 : "for"
+}
+rectangle "Alternative path 2: one value is invalid" as f2 {
+  actor "User" as f2a0
+  rectangle "<&monitor> Application" as f2a1 #E3F2FD
+  file "new values with at\nleast one invalid" as f2w1 #FFF8E1
+  f2a0 --> f2w1 : "1. enters"
+  f2w1 --> f2a1 : "into"
+  file "error message without\nsaving any change" as f2w2 #FFF8E1
+  f2a1 --> f2w2 : "2. shows"
+  f2w2 --> f2a0 : "to"
+}
+rectangle "Alternative path 1: task is done" as f1 {
+  actor "User" as f1a0
+  rectangle "<&monitor> Application" as f1a1 #E3F2FD
+  file "done task" as f1w1 #FFF8E1
+  f1a0 --> f1w1 : "1. selects"
+  f1w1 --> f1a1 : "in"
+  file ""cannot be edited"\nmessage" as f1w2 #FFF8E1
+  f1a1 --> f1w2 : "2. shows"
+  f1w2 --> f1a0 : "to"
+}
+@enduml
