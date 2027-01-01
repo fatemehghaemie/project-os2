@@ -1,0 +1,16 @@
+@startuml
+!theme plain
+skinparam dpi 130
+title Deployment Diagram
+actor "User" as user
+node "User computer" <<device>> {
+  node "Terminal" <<execution environment>> as term
+  node "JVM (Java 17+)" <<execution environment>> as jvm {
+    artifact "todo-app.jar" as jar
+    database "Application memory" as mem
+  }
+}
+user -- term
+term -- jar : standard input/output
+jar -- mem : keeps data until exit
+@enduml
