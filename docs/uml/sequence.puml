@@ -1,0 +1,41 @@
+@startuml
+!theme plain
+skinparam dpi 130
+title Sequence Diagram: Add Task (story 7)
+actor "User" as user
+participant ":TaskCommands" as cli
+participant ":TaskListService" as ls
+participant ":TaskService" as ts
+participant ":AuthService" as auth
+participant ":TaskListRepository" as lr
+participant ":TaskRepository" as tr
+
+user -> cli : option 7
+cli -> auth : requireUser()
+auth --> cli : user
+cli -> user : list ID?
+user --> cli : 1
+cli -> ls : getList(1)
+ls -> auth : requireUser()
+auth --> ls : user
+ls -> lr : findById(1)
+lr --> ls : Optional<TaskList>
+ls --> cli : list
+cli -> user : title, priority and deadline?
+user --> cli : values
+cli -> ts : addTask(1, title, priority, deadline)
+ts -> auth : requireUser()
+auth --> ts : user
+ts -> lr : findById(1)
+lr --> ts : Optional<TaskList>
+alt values are valid
+  ts -> tr : nextId()
+  tr --> ts : id
+  ts -> tr : save(task)
+  ts --> cli : task
+  cli -> user : task added
+else a value is invalid
+  ts --> cli : BusinessRuleException
+  cli -> user : error reason
+end
+@enduml
