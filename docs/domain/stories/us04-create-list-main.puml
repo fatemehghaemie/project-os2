@@ -1,0 +1,19 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 4: Create List (main path)
+actor "User" as a0
+rectangle "<&monitor> Application" as a1 #E3F2FD
+file "list name" as w1 #FFF8E1
+a0 --> w1 : "1. enters"
+w1 --> a1 : "into"
+file "name length and uniqueness\namong own lists" as w2 #FFF8E1
+a1 --> w2 : "2. checks"
+file "list" as w3 #FFF8E1
+a1 --> w3 : "3. creates"
+w3 --> a0 : "for"
+@enduml

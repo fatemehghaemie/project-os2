@@ -1,0 +1,17 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 3: Log out (main path)
+actor "User" as a0
+rectangle "<&monitor> Application" as a1 #E3F2FD
+file "logout" as w1 #FFF8E1
+a0 --> w1 : "1. requests"
+w1 --> a1 : "from"
+file "access to lists" as w2 #FFF8E1
+a1 --> w2 : "2. closes"
+w2 --> a0 : "for"
+@enduml

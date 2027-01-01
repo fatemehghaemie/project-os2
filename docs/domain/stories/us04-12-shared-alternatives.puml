@@ -1,0 +1,29 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Shared alternative paths of stories 4 to 12
+rectangle "Alternative path 2: user is not logged in" as f2 {
+  actor "Guest" as f2a0
+  rectangle "<&monitor> Application" as f2a1 #E3F2FD
+  file "any operation of\nstories 4 to 12" as f2w1 #FFF8E1
+  f2a0 --> f2w1 : "1. requests"
+  f2w1 --> f2a1 : "from"
+  file ""please log in first"\nmessage" as f2w2 #FFF8E1
+  f2a1 --> f2w2 : "2. shows"
+  f2w2 --> f2a0 : "to"
+}
+rectangle "Alternative path 1: ID does not exist or belongs to someone else" as f1 {
+  actor "User" as f1a0
+  rectangle "<&monitor> Application" as f1a1 #E3F2FD
+  file "missing ID or ID of\nanother user" as f1w1 #FFF8E1
+  f1a0 --> f1w1 : "1. enters"
+  f1w1 --> f1a1 : "into"
+  file ""Item not found" message\nwithout changing data" as f1w2 #FFF8E1
+  f1a1 --> f1w2 : "2. shows"
+  f1w2 --> f1a0 : "to"
+}
+@enduml
