@@ -26,7 +26,7 @@ public class TodoService {
     private final Map<Long, User> users = new TreeMap<>();
     private final Map<Long, TaskList> lists = new TreeMap<>();
     private final Map<Long, Task> tasks = new TreeMap<>();
-    private final PasswordHasher passwordHasher = new PasswordHasher();
+    private final PasswordHasher passwordHasher = new Pbkdf2PasswordHasher();
     private final Clock clock;
 
     private long lastUserId;
