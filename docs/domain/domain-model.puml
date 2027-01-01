@@ -1,0 +1,72 @@
+@startuml
+!theme plain
+skinparam dpi 130
+hide empty members
+title Domain Model
+
+class User <<Entity>> {
+  -id: long
+  -username: Username
+  -passwordHash: PasswordHash
+}
+class TaskList <<Entity>> {
+  -id: long
+  -ownerId: long
+  -name: ListName
+  +isOwnedBy(userId: long): boolean
+}
+class Task <<Entity>> {
+  -id: long
+  -listId: long
+  -title: TaskTitle
+  -priority: Priority
+  -deadline: Optional<Deadline>
+  -status: TaskStatus
+  +{static} create(id: long, listId: long, title: TaskTitle, priority: Priority, deadline: Optional<Deadline>): Task
+  +requireEditable(): void
+  +edit(newTitle: TaskTitle, newPriority: Priority, newDeadline: Optional<Deadline>): Task
+  +changeStatus(newStatus: TaskStatus): Task
+  +isDone(): boolean
+  +isOverdue(today: LocalDate): boolean
+}
+class Username <<ValueObject>> {
+  -value: String
+}
+class PasswordHash <<ValueObject>> {
+  -value: String
+}
+class ListName <<ValueObject>> {
+  +{static} MAX_LENGTH: int = 40
+  -value: String
+}
+class TaskTitle <<ValueObject>> {
+  +{static} MAX_LENGTH: int = 80
+  -value: String
+}
+class Deadline <<ValueObject>> {
+  -date: LocalDate
+  +{static} of(date: LocalDate, today: LocalDate): Deadline
+  +isBefore(day: LocalDate): boolean
+}
+enum Priority <<ValueObject>> {
+  LOW
+  MEDIUM
+  HIGH
+  +label(): String
+}
+enum TaskStatus <<ValueObject>> {
+  NOT_DONE
+  DONE
+  +label(): String
+}
+
+User "1" -- "0..*" TaskList : owns >
+TaskList "1" -- "0..*" Task : contains >
+User *-- "1" Username
+User *-- "1" PasswordHash
+TaskList *-- "1" ListName
+Task *-- "1" TaskTitle
+Task *-- "0..1" Deadline
+Task --> "1" Priority
+Task --> "1" TaskStatus
+@enduml

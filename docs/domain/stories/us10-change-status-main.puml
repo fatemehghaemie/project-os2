@@ -1,0 +1,24 @@
+@startuml
+!theme plain
+left to right direction
+skinparam defaultTextAlignment center
+skinparam dpi 130
+skinparam nodesep 25
+skinparam ranksep 45
+title Domain Story 10: Change Task Status (main path)
+actor "User" as a0
+rectangle "<&monitor> Application" as a1 #E3F2FD
+file "task" as w1 #FFF8E1
+a0 --> w1 : "1. selects"
+w1 --> a1 : "in"
+file "new status" as w2 #FFF8E1
+a0 --> w2 : "2. enters"
+w2 --> a1 : "into"
+file "difference from\ncurrent status" as w3 #FFF8E1
+a1 --> w3 : "3. checks"
+file "new task status" as w4 #FFF8E1
+a1 --> w4 : "4. saves"
+w4 --> a0 : "for"
+file "number of\nremaining tasks" as w5 #FFF8E1
+a1 --> w5 : "5. updates"
+@enduml
