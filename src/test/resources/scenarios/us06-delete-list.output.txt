@@ -1,0 +1,274 @@
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 1
+Username: sara
+Password: password1
+Account created. Please log in.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: sara
+Password: password1
+Logged in.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name: Home
+List created with ID 1.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name: University
+List created with ID 2.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 7
+List ID: 1
+Title: Buy bread
+Priority (1: Low, 2: Medium, 3: High): 2
+Deadline as YYYY-MM-DD (empty: no deadline): 
+Task added with ID 1.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 6
+List ID: 1
+Error: The list is not empty. Only an empty list can be deleted.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 10
+Task ID: 1
+New status (1: Done, 2: Not done): 1
+Task status changed to 'Done'.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 6
+List ID: 1
+Error: The list is not empty. Only an empty list can be deleted.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+ID: 1 | Name: Home | Remaining tasks: 0
+ID: 2 | Name: University | Remaining tasks: 0
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 6
+List ID: 2
+List deleted.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+ID: 1 | Name: Home | Remaining tasks: 0
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 11
+Task ID: 1
+Delete task 'Buy bread'? (1: yes, 2: no): 1
+Task deleted.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 6
+List ID: 1
+List deleted.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+You have no lists yet.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 0
+Goodbye

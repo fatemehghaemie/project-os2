@@ -1,0 +1,453 @@
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 1
+Username: sara
+Password: password1
+Account created. Please log in.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: sara
+Password: password1
+Logged in.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 4
+List name: Home
+List created with ID 1.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 7
+List ID: 1
+Title: Buy bread
+Priority (1: Low, 2: Medium, 3: High): 2
+Deadline as YYYY-MM-DD (empty: no deadline): 
+Task added with ID 1.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 3
+Logged out.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 1
+Username: reza
+Password: password1
+Account created. Please log in.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: reza
+Password: password1
+Logged in.
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+You have no lists yet.
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 6
+List ID: 1
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 7
+List ID: 1
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 1
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 1
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 10
+Task ID: 1
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 11
+Task ID: 1
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 6
+List ID: 99
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 7
+List ID: 99
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 99
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 9
+Task ID: 99
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 10
+Task ID: 99
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 11
+Task ID: 99
+Error: Item not found
+
+=== Todo App | reza ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 3
+Logged out.
+
+=== Todo App | Guest ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 2
+Username: sara
+Password: password1
+Logged in.
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 5
+ID: 1 | Name: Home | Remaining tasks: 1
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 8
+List ID: 1
+ID: 1 | Title: Buy bread | Priority: Medium | Deadline: No deadline | Status: Not done
+
+=== Todo App | sara ===
+1. Register
+2. Log in
+3. Log out
+4. Create list
+5. Show lists
+6. Delete list
+7. Add task
+8. Show tasks of a list
+9. Edit task
+10. Change task status
+11. Delete task
+12. Show overdue tasks
+0. Exit
+Option: 0
+Goodbye
